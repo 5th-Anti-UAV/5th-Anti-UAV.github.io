@@ -1,0 +1,104 @@
+*{box-sizing:border-box}
+:root{--ink:#102e52;--blue:#105fa9;--body:#405772;--line:#dbe6ef;--pale:#f0f7fd;--sky:#8cdcff}
+body{margin:0;color:var(--body);font:17px/1.65 "Segoe UI",Arial,sans-serif;background:white}
+.wrap{width:min(1160px,88%);margin:auto}
+img{max-width:100%;display:block}figure,p,h1,h2,h3{margin:0}
+h1,h2,h3,b,strong{color:var(--ink)}h1,h2,h3{line-height:1.15;letter-spacing:-.033em}
+h1{font-size:clamp(38px,4vw,56px)}h2{font-size:clamp(28px,3vw,38px);margin-bottom:24px}
+h3{font-size:22px;letter-spacing:-.018em}p{margin:12px 0 18px;max-width:85ch}
+a{color:var(--blue);text-decoration:none;font-weight:600}a:hover{text-decoration:underline;text-underline-offset:4px}
+button,summary{cursor:pointer;font:inherit;color:inherit}button{background:none;border:0;padding:0}summary{list-style:none}summary::-webkit-details-marker{display:none}
+:focus-visible{outline:3px solid #e99631;outline-offset:4px}
+.skip{position:absolute;left:10px;top:-100px;z-index:20;background:white;padding:10px}.skip:focus{top:10px}
+header{position:relative;z-index:5;background:white;border-bottom:1px solid #102e520a}
+.bar,.brand,nav,.foot,.actions,.meta,.meta span,.sponsor,.contacts,.switch{display:flex;align-items:center}
+.bar{height:80px;justify-content:space-between}
+.brand{font-size:25px;letter-spacing:-1px;color:var(--ink);font-weight:750;white-space:nowrap}.brand img{margin-right:10px}.brand span{color:#1775ba;margin-left:6px;font-weight:500}
+nav{height:100%;gap:clamp(20px,2.35vw,38px);font-size:16px;font-weight:600;color:var(--ink)}
+nav a{color:inherit}nav a:hover,.brand:hover{text-decoration:none}
+nav>a,nav>details>summary{height:80px;display:flex;align-items:center;position:relative}
+nav>a[aria-current]:after,nav>.selected>summary:before{content:"";height:3px;background:var(--blue);position:absolute;bottom:0;left:0;right:0}
+nav a[aria-current],nav a:hover,nav summary:hover,.selected>summary,nav details[open]>summary{color:var(--blue)}
+summary:after{content:"";display:inline-block;width:6px;height:6px;transform:rotate(45deg);border-right:1.6px solid;border-bottom:1.6px solid;margin:0 3px 4px 10px}
+details[open]>summary:after{transform:rotate(225deg);margin-bottom:-2px}
+#challenge{position:relative}.dropdown{position:absolute;top:calc(100% - 6px);left:50%;transform:translateX(-50%);background:white;border:1px solid var(--line);padding:7px;border-radius:10px;width:268px;box-shadow:0 16px 38px #0a305225}
+.dropdown a,.dropdown summary{display:flex;align-items:center;justify-content:space-between;padding:10px 14px;border-radius:6px}.dropdown a:hover,.dropdown summary:hover,.nested{background:var(--pale)}.nested{font-size:15px}.nested small{color:#50678a;font-weight:500}.nested a:hover{background:#daeefe}
+#menu{display:none}
+.hero{position:relative;isolation:isolate;color:white;background:#0a315d;overflow:hidden}
+.hero:before{content:"";position:absolute;inset:0 0 0 auto;z-index:-1;aspect-ratio:2617/1392;max-width:100%;background:linear-gradient(90deg,#0a315d 0%,#0a315df2 6%,#0a315d99 27%,#0a315d00 54%),url("../intro/seattle.jpg") right top/cover}
+.hero .wrap{padding:clamp(64px,6vw,105px) 0}
+.eyebrow{color:var(--blue);font-weight:700;letter-spacing:.14em;text-transform:uppercase;font-size:13px;line-height:1.5;margin-bottom:14px}
+.hero .eyebrow{color:#ddf4ff;display:flex;align-items:center;gap:13px;font-size:15px}
+.hero .eyebrow:before{content:"";display:block;width:38px;height:2px;background:var(--sky)}
+.hero h1{color:white;font-size:clamp(42px,4.25vw,67px);line-height:1.08;font-weight:700;letter-spacing:-.045em;text-shadow:0 2px 14px #05234235}
+.hero h1 span{color:var(--sky)}
+.meta{gap:24px;margin:26px 0 36px;flex-wrap:wrap;font-weight:500;font-size:18px}
+.meta span{gap:8px}.meta svg{width:21px;color:#b6e9ff}
+.actions{gap:14px;flex-wrap:wrap}.btn{background:white;color:#103d6d;border:1px solid white;padding:12px 22px;font-size:16px;font-weight:650;line-height:1.55;border-radius:7px;transition:.2s background}.btn span{margin-left:9px}.outline{background:#092d533d;color:white;border-color:#ffffffad}.btn:hover{background:#ddecfb;color:#103d6d;text-decoration:none}
+.strip{background:#f1f7fc;border-bottom:1px solid var(--line)}
+.strip .wrap{display:flex;align-items:center;justify-content:space-between;gap:14px;padding:30px 0}
+.strip .wrap>div{display:flex;align-items:center;gap:13px}
+.strip strong,.strip small{display:block;line-height:1.35}.strip strong{font-size:22px;letter-spacing:-.025em}.strip small{font-size:14px;margin-top:4px}.strip a{font-size:15px;white-space:nowrap}.strip svg{width:26px;min-width:21px;color:#28659b}
+.content{padding:4px 0 36px}
+section{padding:52px 0;border-bottom:1px solid var(--line)}
+section:last-child{border:0}
+.about,.tracks,.gallery,.guests,.committee,.criterion{display:grid;gap:26px}
+.about{grid-template-columns:1.15fr 1fr;gap:7%;align-items:center;padding:62px 0}
+.about img{width:100%;border-radius:12px;aspect-ratio:1.88;object-fit:cover}
+figcaption{margin-top:10px;font-size:14px;color:#50617a}
+.tracks{grid-template-columns:repeat(3,1fr);gap:24px}
+.tracks article{border-top:3px solid #237ec3;background:#f4f9fe;padding:24px;display:flex;flex-direction:column}
+.tracks h3{margin-bottom:12px}.tracks p{margin:0 0 25px}.tracks a{margin-top:auto}
+.guests,.committee,.gallery{grid-template-columns:repeat(4,minmax(0,1fr));row-gap:42px}
+.guests,.committee{text-align:center;padding:16px 0 22px}
+.guests img,.committee img{width:145px;height:145px;object-fit:cover;object-position:50% 22%;border-radius:50%;margin:0 auto 19px;background:#e7f2fe}
+.guests h3,.committee h3{font-size:20px}.guests p,.committee p{margin:9px auto 0;line-height:1.48;font-size:15px}
+.guests .expertise{margin:14px auto}
+.sponsor,.contacts{gap:32px;flex-wrap:wrap}
+.mast{background:linear-gradient(105deg,#eef7ff 8%,#e4f0fb);border-bottom:1px solid var(--line)}
+.mast .wrap{padding:46px 0}.mast p{margin:14px 0 0;max-width:69ch;font-size:18px}
+.tablebox{overflow:auto;border:1px solid var(--line);border-radius:9px;margin:22px 0}
+table{border-collapse:collapse;width:100%;text-align:left;line-height:1.55;font-size:16px;font-variant-numeric:tabular-nums}
+th,td{padding:14px 22px;vertical-align:top}th{background:#193f6b;color:white;font-size:15px}
+td{border-top:1px solid var(--line)}tr:nth-child(even){background:#f7fafd}
+td:first-child{font-weight:650;color:var(--ink);width:17%;white-space:nowrap}
+.ranking tbody tr:first-child{background:#eaf6ff;font-weight:700}.ranking td:last-child{font-weight:650;color:var(--blue)}
+.award td{font-size:15px;white-space:normal}.award td:first-child{width:8%}.award table{min-width:680px}.award td:last-child{width:45%}
+.criterion{grid-template-columns:18% 1fr;scroll-margin-top:20px;border-top:1px solid var(--line);padding-top:24px}.criterion p{margin:8px 0 18px}
+.legacy{font-size:14px;font-weight:400;color:#56687f}.prior{background:#f4f8fc;padding:20px 26px;border-radius:8px;margin:23px 0}
+.prior summary{font-weight:600;color:var(--ink)}.prior summary:after{float:right;margin-top:8px}.prior .legacy{display:inline-block}.formula{max-height:100px}
+.gallery{gap:20px;margin-top:32px}.clip{position:relative;width:100%;display:block;background:#132d48;overflow:hidden;border-radius:8px}
+.clip img{width:100%;aspect-ratio:5/4;object-fit:contain}.clip span{background:#0a1c34dd;color:white;font-weight:600;font-size:13px;position:absolute;bottom:8px;left:8px;padding:4px 10px;border-radius:5px}
+.switch{gap:12px;flex-wrap:wrap;margin-top:36px}.switch a{padding:8px 16px;border:1px solid var(--line);border-radius:6px;font-size:15px}.switch .current{background:var(--ink);color:white}
+.papers article+article{border-top:1px solid var(--line);padding-top:22px}.papers p{font-size:16px}
+li{padding:4px 0}pre{overflow:auto;white-space:pre-wrap;overflow-wrap:anywhere;font-size:14px;background:var(--pale);padding:24px;border-radius:8px}
+footer{background:#102e52;color:#c8dcec;font-size:15px}.foot{padding:34px 0;gap:26px;justify-content:space-between}.foot a,.foot strong{color:white}.foot img{width:125px}
+@media(max-width:1050px){
+.wrap{width:91%}nav{font-size:15px;gap:18px}.brand{font-size:22px}.strip svg{display:none}.strip small{font-size:13px}.tracks{gap:14px}.tracks article{padding:18px}}
+@media(max-width:880px){
+.bar{height:68px}.brand img{width:40px}.brand{font-size:22px}
+#menu{display:block;font-weight:600;color:var(--ink);font-size:16px;padding:9px}#menu b{margin-left:5px}
+nav{display:none;position:absolute;top:100%;left:0;width:100%;height:auto;max-height:calc(100dvh - 68px);overflow:auto;background:white;padding:8px 5% 20px;box-shadow:0 15px 18px #15334f24}
+nav.visible{display:block}nav>a,nav>details>summary{height:auto;padding:11px 6px}nav>a[aria-current]:after,nav>.selected>summary:before{display:none}
+.dropdown{width:100%;position:static;box-shadow:none;transform:none;border:0;padding:0 6px 0 16px}
+.strip .wrap{display:grid;grid-template-columns:1fr 1fr 120px;gap:18px}.strip .wrap>a{grid-column:3;grid-row:1/3}.strip svg{display:block}
+.hero:before{background-size:100% 100%,100% auto;background-repeat:no-repeat;mask-image:linear-gradient(black 70%,transparent 100%)}.hero h1{font-size:40px}.hero .wrap{padding:55px 0}.meta{font-size:16px}
+.about{gap:22px;grid-template-columns:1fr}.about figure{max-width:580px}
+.guests,.committee,.gallery{grid-template-columns:repeat(2,minmax(0,1fr))}.tracks{grid-template-columns:1fr}.foot{flex-wrap:wrap}
+}
+@media(max-width:650px){
+body{font-size:16px}.wrap{width:89%}.hero:before{width:100%;inset:0 0 auto 0;background:url("../intro/seattle.jpg") center top/contain no-repeat;mask-image:linear-gradient(black 46%,#0009 75%,transparent 100%)}
+.hero .wrap{padding:40vw 0 33px}.hero h1{font-size:clamp(32px,8.6vw,43px);max-width:11em}.hero .eyebrow{font-size:12px}.meta{gap:9px 15px;margin:21px 0 26px;font-size:14px}.meta span{gap:4px}.meta svg{width:16px}.actions{gap:9px}.btn{padding:11px 13px;font-size:14px}.btn span{margin:0}
+.strip .wrap{grid-template-columns:1fr 1fr;gap:20px 14px;padding:22px 0}.strip .wrap>a{grid-column:1/-1;grid-row:auto}.strip svg{display:none}.strip strong{font-size:19px}
+.mast .wrap{padding:32px 0}.mast p{font-size:16px}
+section,.about{padding:34px 0}h2{margin-bottom:18px}h3{font-size:20px}
+.criterion{grid-template-columns:1fr;gap:0}.criterion .eyebrow{margin-bottom:6px}
+.guests,.committee{gap:32px 14px}.guests img,.committee img{width:106px;height:106px}.guests p,.committee p{font-size:14px}.committee h3,.guests h3{font-size:18px}
+.gallery{gap:14px}.clip span{font-size:12px}.prior{padding:16px}.prior summary:after{float:none}
+table{font-size:14px}th,td{padding:12px 10px}th{font-size:14px}td:first-child{width:auto}.dates td:first-child{width:27%}.switch{gap:7px}.switch a{font-size:14px;padding:7px 10px}.ranking td{overflow-wrap:anywhere}.ranking td:first-child{width:16%}.foot{display:grid;gap:18px}.contacts{gap:4px}
+}
+@media(min-width:1700px){.hero .wrap{padding:120px 0}}
+
+
+@media (min-width:881px) and (max-width:1150px){.hero:before{background-image:linear-gradient(90deg,#0a315d 0%,#0a315d99 40%,transparent 65%),url("../intro/seattle.jpg")}}
+@media(min-width:1051px){.committee.advisory{grid-template-columns:repeat(5,minmax(0,1fr))}}

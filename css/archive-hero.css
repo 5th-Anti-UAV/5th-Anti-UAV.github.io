@@ -1,0 +1,25 @@
+.archive-hero::before {
+  width: 62%;
+  aspect-ratio: auto;
+  background: var(--scene) center top / cover no-repeat;
+  mask-image: linear-gradient(90deg, transparent, #0004 16%, #000e 40%, black 60%);
+}
+.archive-hero .meta { margin-bottom: 0; }
+.archive-hero.cvpr2020 { --scene: url("../leaderboard/cvpr2020.jpg"); }
+.archive-hero.iccv2021 { --scene: url("../leaderboard2/iccv2021.jpg"); }
+.archive-hero.cvpr2023 { --scene: url("../leaderboard3/cvpr2023.jpg"); }
+.archive-hero.cvpr2025 { --scene: url("../leaderboard4/cvpr2025.jpg"); }
+.archive-hero.cvpr2023::before { background-position: center 58%; }
+@media (min-width: 651px) and (max-width: 1150px) {
+  .archive-hero::before {
+    mask-image: linear-gradient(90deg, transparent, #0004 30%, black 75%);
+  }
+}
+@media (max-width: 650px) {
+  .archive-hero::before {
+    width: 100%;
+    height: 50vw;
+    mask-image: linear-gradient(black 50%, transparent);
+  }
+  .archive-hero h1 { font-size: clamp(25px, 8vw, 43px); max-width: none; }
+}
