@@ -101,4 +101,54 @@ table{font-size:14px}th,td{padding:12px 10px}th{font-size:14px}td:first-child{wi
 
 
 @media (min-width:881px) and (max-width:1150px){.hero:before{background-image:linear-gradient(90deg,#0a315d 0%,#0a315d99 40%,transparent 65%),url("../intro/seattle.jpg")}}
-@media(min-width:1051px){.committee.advisory{grid-template-columns:repeat(5,minmax(0,1fr))}}
+.committee:not(.advisory) h3 a {
+  text-decoration: underline;
+  text-decoration-color: #9dbfde;
+  text-underline-offset: 4px;
+}
+.committee:not(.advisory) h3 a:hover {
+  text-decoration-color: currentColor;
+}
+.committee.advisory {
+  grid-template-columns: repeat(3,minmax(0,1fr));
+  gap: 20px;
+}
+.advisory article {
+  display: flex;
+}
+.advisory .profile {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  width: 100%;
+  padding: 26px 16px;
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  background: var(--pale);
+  color: var(--body);
+  font-weight: 400;
+  text-decoration: none;
+}
+.advisory .profile:hover,
+.advisory .profile:focus-visible {
+  border-color: var(--blue);
+  background: #e7f3ff;
+}
+.advisory .profile p {
+  margin-bottom: 20px;
+}
+.advisory .profile .btn {
+  margin-top: auto;
+  color: white;
+  background: var(--blue);
+  border-color: var(--blue);
+}
+.advisory .profile:hover .btn,
+.advisory .profile:focus-visible .btn {
+  background: var(--ink);
+  border-color: var(--ink);
+}
+@media(max-width: 720px) {
+  .committee.advisory { grid-template-columns: 1fr; }
+  .advisory .profile { padding: 20px 16px; }
+}
